@@ -13,7 +13,8 @@ import numpy as np
 from sklearn.inspection import permutation_importance
 
 # Load dataset
-df = pd.read_csv(r"C:\Users\juzer\OneDrive\Desktop\python\Breast Cancer\Breast_Cancer.csv")
+# Dataset ships with this repository; run the script from the repository root.
+df = pd.read_csv("Breast_Cancer Dataset.csv")
 df.columns = df.columns.str.strip()  # Remove spaces around column names
 print(df.columns.tolist()) 
 

@@ -1,24 +1,49 @@
-# Breast-Cancer-Diagnosis-ML
-A machine learning pipeline for breast cancer classification using diagnostic data. Implements multiple models and performance metrics.
-# 🎗️ Breast Cancer Prediction using Machine Learning
+# Breast Cancer Outcome Prediction — Integrated ML Classifiers
 
-This project aims to predict breast cancer survival status using clinical and pathological features through multiple machine learning models. The dataset from the open source platform 'Kaggle' includes patient attributes such as tumor stage, hormone receptor status, lymph node involvement, and survival outcomes.
+Ensemble machine learning for survival outcome prediction in breast cancer, built on
+clinical and pathological features, with feature-importance analysis to identify which
+variables actually carry prognostic weight.
 
+**Published:** *Predicting Breast Cancer Outcomes Using Integrated Machine Learning
+Classifiers* — 2025 IEEE 13th Region 10 Humanitarian Technology Conference (R10-HTC).
+[doi:10.1109/R10-HTC63995.2025.11394240](https://doi.org/10.1109/R10-HTC63995.2025.11394240)
 
-## 🧠 ML Models Used
+## Result
 
-- Logistic Regression (LR)
-- Random Forest (RF)
-- K-Nearest Neighbors (KNN)
-- Support Vector Machine (SVM)
-- XGBoost Classifier
-- Voting Classifier (Ensemble)
+A soft-voting ensemble of five classifiers reached **90.93% test accuracy**, beating every
+individual model by improving generalisation and reducing overfitting. Feature importance
+identified **tumour size, survival duration, T stage and 6th stage** as the strongest
+predictors.
 
-## 📁 Project Structure
+## Approach
 
-📁 Breast-Cancer-Diagnosis-ML/
-│
-├── breast_cancer_prediction.py # Main Python script with complete pipeline
-├── breast_cancer_data.csv # Dataset file (optional for GitHub, or sample)
-├── requirements.txt # Required libraries
-└── README.md # Project overview (this file)
+- Clinical and pathological features: tumour stage, hormone receptor status, lymph node
+  involvement, survival outcome
+- Label encoding and feature scaling
+- Five classifiers: Logistic Regression, Random Forest, KNN, SVM and XGBoost
+- Soft-voting ensemble over all five
+- Permutation importance for prognostic feature ranking, plus confusion matrices and
+  classification reports per model
+
+## Running it
+
+```bash
+pip install -r Requirements.txt
+python "Breast Cancer Prediction.py"
+```
+
+Run it from the repository root — the script reads `Breast_Cancer Dataset.csv`, which is
+committed here.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `Breast Cancer Prediction.py` | Full pipeline: preprocessing, training, ensembling, evaluation |
+| `Breast_Cancer Dataset.csv` | Dataset (open source, via Kaggle) |
+| `Requirements.txt` | Python dependencies |
+
+## Author
+
+Zuzer Chathiwala — B.Tech Bioinformatics, Marwadi University.
+More work at [zuzer53.github.io](https://zuzer53.github.io).
